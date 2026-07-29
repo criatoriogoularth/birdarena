@@ -1,0 +1,8 @@
+2026-07-29 17:06:47,825 - WARNING - SECRET_KEY não definida em variável de ambiente — usando valor de desenvolvimento. Defina SECRET_KEY no ambiente antes de ir para produção.
+2026-07-29 17:06:53,148 - INFO - 🚀 Iniciando servidor Flask...
+2026-07-29 17:06:53,151 - INFO - ✅ Thread de verificação iniciada
+2026-07-29 17:06:53,404 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.3.6:5000
+2026-07-29 17:06:53,405 - INFO - [33mPress CTRL+C to quit[0m
